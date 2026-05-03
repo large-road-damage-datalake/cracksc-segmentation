@@ -1,0 +1,30 @@
+{
+  "total_images": 197,
+  "total_annotations": 535,
+  "total_classes": 1,
+  "annotated_images": 195,
+  "annotation_coverage": 0.9898477157360406,
+  "image_resolution_histogram": {
+    "320x480": 197
+  },
+  "resolution_details": [
+    {
+      "resolution": "320x480",
+      "count": 197
+    }
+  ],
+  "splits_breakdown": {
+    "data": {
+      "images": 197,
+      "annotations": 535,
+      "annotated_images": 195,
+      "annotation_coverage": 0.9898477157360406,
+      "classes": {
+        "crack": 535
+      },
+      "image_resolution_histogram": {
+        "320x480": 197
+      }
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "basic_info": {
+    "id": "cracksc-segmentation",
+    "name": "CrackSC",
+    "short_name": "cracksc-seg",
+    "description": "Segmentation packaging of CrackSC with pixel-level crack masks from iPhone 8 imagery.",
+    "year": 2022
+  },
+  "project_context": {
+    "task": "segmentation",
+    "tasks": [
+      "segmentation"
+    ],
+    "damage_types": [
+      "crack"
+    ],
+    "task_classification": {
+      "primary_task": "segmentation",
+      "task_subtype": "semantic_segmentation"
+    },
+    "label_taxonomy_version": "road_damage_v2",
+    "segmentation_type": "semantic_segmentation",
+    "task_subtype": "semantic_segmentation"
+  },
+  "imaging_setup": {
+    "camera": "iPhone 8",
+    "camera_viewpoint": [
+      "top-down"
+    ],
+    "resolution": "320x480",
+    "lighting_conditions": "Outdoor scenes with shadows, leaves, and moss",
+    "capture_height_mm": "Not reported",
+    "geotagged": false,
+    "resolution_details": [
+      {
+        "resolution": "320x480",
+        "count": 197
+      }
+    ],
+    "resolution_by_country": [
+      {
+        "name": "United States",
+        "resolutions": [
+          "320x480"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "320x480",
+            "count": 197
+          }
+        ]
+      }
+    ]
+  },
+  "annotation_schema": [
+    {
+      "type": "segmentation_mask",
+      "description": "Binary crack masks",
+      "classes": [
+        {
+          "id": 1,
+          "name": "crack",
+          "description": "CrackSC class: crack",
+          "color": "#294F71",
+          "canonical_name": "crack",
+          "instances": 535
+        }
+      ]
+    }
+  ],
+  "class_taxonomy": {
+    "version": "road_damage_v2",
+    "classes": [
+      {
+        "canonical_name": "crack",
+        "display_name": "Crack",
+        "damage_family": "crack",
+        "damage_subtype": "generic",
+        "role": "damage_target",
+        "semantic_role": "damage",
+        "training_role": "target",
+        "status": "stable",
+        "is_damage_target": true,
+        "aliases": [
+          "crack",
+          "cracked"
+        ],
+        "source_labels": [
+          "crack"
+        ],
+        "taxonomy_source": "registry",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      }
+    ],
+    "damage_types": [
+      "crack"
+    ],
+    "unresolved_labels": []
+  },
+  "statistics": {
+    "n_images": 197,
+    "n_annotations": 535,
+    "n_images_with_annotations": 195,
+    "average_annotations_per_image": 2.715736040609137,
+    "dataset_size": "10.15 MB",
+    "dataset_size_bytes": 10647509,
+    "dataset_file_count": 394,
+    "image_format": "png_masks",
+    "class_distribution": {
+      "crack": 535
+    },
+    "split": {
+      "data": {
+        "n_images": 197,
+        "percentage": 1.0,
+        "n_images_with_annotations": 195,
+        "annotation_coverage": 0.9898,
+        "dataset_size": "10.15 MB",
+        "dataset_size_bytes": 10647509,
+        "dataset_file_count": 394
+      }
+    }
+  },
+  "geographic_coverage": {
+    "countries": [
+      {
+        "name": "United States",
+        "image_count": 197,
+        "annotated_image_count": 195,
+        "annotation_coverage": 0.9898
+      }
+    ],
+    "temporal_scope": "Captured around Enoree Ave, Columbia, South Carolina; published 2022"
+  },
+  "quality_assurance": {
+    "annotation_quality": "Pixel-level masks provided by source dataset",
+    "inter_annotator_agreement": "Not reported",
+    "review_status": "Published dataset"
+  },
+  "authors": [
+    {
+      "name": "Feng Guo",
+      "affiliation": "Shandong University",
+      "role": "Dataset Creator"
+    },
+    {
+      "name": "Yu Qian",
+      "affiliation": "University of South Carolina",
+      "role": "Dataset Creator"
+    },
+    {
+      "name": "Jian Liu",
+      "affiliation": "Shandong University",
+      "role": "Dataset Creator"
+    },
+    {
+      "name": "Huayang Yu",
+      "affiliation": "South China University of Technology",
+      "role": "Dataset Creator"
+    }
+  ],
+  "license": "No explicit license stated in source repository",
+  "links": {
+    "github": "https://github.com/large-road-damage-datalake/cracksc-segmentation",
+    "download": "https://github.com/jonguo111/Transformer-Crack",
+    "paper": "https://www.sciencedirect.com/science/article/abs/pii/S0926580522005167",
+    "doi": "https://doi.org/10.1016/j.autcon.2022.104646",
+    "homepage": "https://github.com/jonguo111/Transformer-Crack"
+  },
+  "citation": {
+    "bibtex": "@article{guo2023pavement,\n  title = {Pavement crack detection based on transformer network},\n  author = {Guo, Feng and Qian, Yu and Liu, Jian and Yu, Huayang},\n  journal = {Automation in Construction},\n  volume = {145},\n  pages = {104646},\n  year = {2022},\n  doi = {10.1016/j.autcon.2022.104646},\n  url = {https://doi.org/10.1016/j.autcon.2022.104646}\n}"
+  },
+  "tags": [
+    "segmentation",
+    "pavement-crack",
+    "cracksc",
+    "png-masks",
+    "united-states",
+    "top-down",
+    "smartphone"
+  ],
+  "source_publication": {
+    "dataset_doi": "Not provided",
+    "article_doi": "10.1016/j.autcon.2022.104646",
+    "article_title": "Pavement crack detection based on transformer network",
+    "journal": "Automation in Construction",
+    "year": 2022
+  }
+}

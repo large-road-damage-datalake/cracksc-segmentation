@@ -1,0 +1,16 @@
+{
+  "type": "bar",
+  "title": "Class Distribution",
+  "data": {
+    "labels": [
+      "crack"
+    ],
+    "values": [
+      535
+    ],
+    "total": 535,
+    "percentages": [
+      100.0
+    ]
+  }
+}
