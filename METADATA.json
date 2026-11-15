@@ -4,8 +4,8 @@
     "id": "cracksc-segmentation",
     "name": "CrackSC",
     "short_name": "cracksc-seg",
-    "description": "Segmentation packaging of CrackSC with pixel-level crack masks from iPhone 8 imagery.",
-    "year": 2022
+    "description": "CrackSC is a pavement crack segmentation dataset containing 197 images (320x480) captured with an iPhone 8 around Enoree Ave, Columbia, South Carolina under challenging conditions with shadows, leaves, and moss.",
+    "year": 2023
   },
   "project_context": {
     "task": "segmentation",
@@ -24,7 +24,7 @@
     "task_subtype": "semantic_segmentation"
   },
   "imaging_setup": {
-    "camera": "iPhone 8",
+    "camera": "Smartphone camera (iPhone 8)",
     "camera_viewpoint": [
       "top-down"
     ],
@@ -120,9 +120,11 @@
         "annotation_coverage": 0.9898,
         "dataset_size": "10.15 MB",
         "dataset_size_bytes": 10647509,
-        "dataset_file_count": 394
+        "dataset_file_count": 394,
+        "annotated": true
       }
-    }
+    },
+    "n_images_in_annotated_splits": 197
   },
   "geographic_coverage": {
     "countries": [
@@ -133,36 +135,36 @@
         "annotation_coverage": 0.9898
       }
     ],
-    "temporal_scope": "Captured around Enoree Ave, Columbia, South Carolina; published 2022"
+    "temporal_scope": "Captured around Enoree Ave, Columbia, South Carolina; repository released September 2022, article published in Vol. 145 (January 2023)"
   },
   "quality_assurance": {
-    "annotation_quality": "Pixel-level masks provided by source dataset",
+    "annotation_quality": "Pixel-level binary crack masks provided by the source repository (195 images with crack masks and 2 images, 147.png and 148.png, with empty background masks).",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset"
   },
   "authors": [
     {
       "name": "Feng Guo",
-      "affiliation": "Shandong University",
+      "affiliation": "School of Qilu Transportation, Shandong University, Jinan, China",
       "role": "Dataset Creator"
     },
     {
       "name": "Yu Qian",
-      "affiliation": "University of South Carolina",
+      "affiliation": "Department of Civil and Environmental Engineering, University of South Carolina, Columbia, SC, United States",
       "role": "Dataset Creator"
     },
     {
       "name": "Jian Liu",
-      "affiliation": "Shandong University",
+      "affiliation": "School of Qilu Transportation, Shandong University, Jinan, China",
       "role": "Dataset Creator"
     },
     {
       "name": "Huayang Yu",
-      "affiliation": "South China University of Technology",
+      "affiliation": "School of Civil Engineering and Transportation, South China University of Technology, Guangzhou, China",
       "role": "Dataset Creator"
     }
   ],
-  "license": "No explicit license stated in source repository",
+  "license": "MIT",
   "links": {
     "github": "https://github.com/large-road-damage-datalake/cracksc-segmentation",
     "download": "https://github.com/jonguo111/Transformer-Crack",
@@ -171,7 +173,7 @@
     "homepage": "https://github.com/jonguo111/Transformer-Crack"
   },
   "citation": {
-    "bibtex": "@article{guo2023pavement,\n  title = {Pavement crack detection based on transformer network},\n  author = {Guo, Feng and Qian, Yu and Liu, Jian and Yu, Huayang},\n  journal = {Automation in Construction},\n  volume = {145},\n  pages = {104646},\n  year = {2022},\n  doi = {10.1016/j.autcon.2022.104646},\n  url = {https://doi.org/10.1016/j.autcon.2022.104646}\n}"
+    "bibtex": "@article{guo2023pavement,\n  title = {Pavement crack detection based on transformer network},\n  author = {Guo, Feng and Qian, Yu and Liu, Jian and Yu, Huayang},\n  journal = {Automation in Construction},\n  volume = {145},\n  pages = {104646},\n  year = {2023},\n  doi = {10.1016/j.autcon.2022.104646},\n  url = {https://doi.org/10.1016/j.autcon.2022.104646}\n}"
   },
   "tags": [
     "segmentation",
@@ -187,6 +189,6 @@
     "article_doi": "10.1016/j.autcon.2022.104646",
     "article_title": "Pavement crack detection based on transformer network",
     "journal": "Automation in Construction",
-    "year": 2022
+    "year": 2023
   }
 }

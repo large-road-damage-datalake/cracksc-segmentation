@@ -2,9 +2,9 @@
 
 ## Source Dataset License
 
-No explicit license is stated in the source repository:
+The source repository is licensed under the MIT License (`Copyright (c) 2022 Feng Guo`):
 
-- https://github.com/jonguo111/Transformer-Crack
+- https://github.com/jonguo111/Transformer-Crack/blob/main/LICENSE
 
 ## Package Notice
 
