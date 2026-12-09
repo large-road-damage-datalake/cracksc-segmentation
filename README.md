@@ -12,7 +12,7 @@ CrackSC is a pavement crack segmentation dataset introduced by Guo et al. (2023)
 - Annotation format: binary PNG masks (255 = crack, 0 = background)
 - Split: no official split provided by the dataset release
 
-The dataset contains 197 images (`320x480`) captured by an iPhone 8 around Enoree Ave in Columbia, South Carolina (195 images contain crack masks and 2 images, `147.png` and `148.png`, have empty background masks). Images emphasize complex scenes with shadows, leaves, and moss.
+The dataset contains 197 images (`320x480`) captured by an iPhone 8 around Enoree Ave in Columbia, South Carolina (195 images contain crack masks and 2 have empty background masks). Images emphasize complex scenes with shadows, leaves, and moss.
 
 ## Source Dataset
 
